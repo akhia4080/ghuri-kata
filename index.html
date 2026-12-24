@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Ghuri Kata: Rooftop Kite Fight</title>
+<meta name="description" content="Fly a kite over the rooftops of Old Dhaka and cut your rivals loose. A free browser game for phone and desktop.">
+<meta name="theme-color" content="#2a1533">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghuri Kata: Rooftop Kite Fight">
+<meta property="og:description" content="Fly a kite over the rooftops of Old Dhaka and cut your rivals loose. A free browser game for phone and desktop.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 15 16 30 3 15Z' fill='%23ffb000' stroke='%232a1533' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" aria-label="Kite fight. Drag to steer. Hold Dheel or Taan when strings cross."></canvas>
+  <header id="hud" hidden>
+    <div><span id="round">Rival 1</span><div class="bar"><i id="foeBar"></i></div></div>
+    <div class="mine"><span id="lives">Kites: 3</span><div class="bar"><i id="myBar"></i></div></div>
+    <button id="mute" type="button">Sound on</button>
+  </header>
+  <p id="call" role="status"></p>
+  <nav id="pads" hidden>
+    <button id="dheel" type="button"><b>Dheel</b><small>let go &middot; A</small></button>
+    <button id="taan" type="button"><b>Taan</b><small>pull &middot; D</small></button>
+  </nav>
+  <section id="panel">
+    <h1 id="title">Ghuri Kata</h1>
+    <p id="text">A winter afternoon on the rooftops of Old Dhaka. Cross strings with your rivals and cut them loose.</p>
+    <ul id="how">
+      <li>Drag the sky (or arrow keys) to fly into a rival's string.</li>
+      <li>Rival is <b>pulling</b>: answer with <b>Dheel</b>.</li>
+      <li>Rival is <b>letting go</b>: answer with <b>Taan</b>.</li>
+    </ul>
+    <button id="go" type="button">Fly the kite</button>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
